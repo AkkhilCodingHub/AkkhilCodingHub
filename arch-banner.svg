@@ -1,0 +1,27 @@
+<svg width="854" height="96" viewBox="0 0 854 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="I USE ARCH BTW">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B2447"/>
+      <stop offset="100%" stop-color="#19376D"/>
+    </linearGradient>
+  </defs>
+  <rect width="854" height="96" rx="14" fill="url(#bg)"/>
+  <circle cx="70" cy="22" r="2.5" fill="#FFFFFF" opacity="0.8"/><circle cx="130" cy="75" r="2" fill="#FFFFFF" opacity="0.6"/><circle cx="195" cy="18" r="3" fill="#FFFFFF" opacity="0.7"/><circle cx="270" cy="82" r="2" fill="#FFFFFF" opacity="0.5"/><circle cx="340" cy="15" r="2.5" fill="#FFFFFF" opacity="0.7"/><circle cx="520" cy="16" r="2.5" fill="#FFFFFF" opacity="0.7"/><circle cx="610" cy="80" r="2" fill="#FFFFFF" opacity="0.6"/><circle cx="690" cy="22" r="3" fill="#FFFFFF" opacity="0.8"/><circle cx="760" cy="72" r="2.5" fill="#FFFFFF" opacity="0.7"/><circle cx="815" cy="30" r="2" fill="#FFFFFF" opacity="0.6"/><circle cx="45" cy="65" r="2" fill="#FFFFFF" opacity="0.5"/><circle cx="440" cy="85" r="2" fill="#FFFFFF" opacity="0.5"/>
+    <g transform="translate(152, 8) rotate(-14)">
+      <!-- Red hat body -->
+      <path d="M 10 34 C 14 10, 34 2, 48 14 C 54 19, 56 26, 52 34 Z" fill="#D90429"/>
+      <!-- Shadow fold -->
+      <path d="M 32 7 C 40 8, 48 16, 50 32 L 42 32 C 41 20, 36 12, 32 7 Z" fill="#A4061F" opacity="0.6"/>
+      <!-- White pom-pom -->
+      <circle cx="51" cy="14" r="6.5" fill="#FFFFFF"/>
+      <!-- Fluffy white trim -->
+      <rect x="6" y="31" width="48" height="10" rx="5" fill="#FFFFFF"/>
+    </g>
+    
+  <text x="427" y="57" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="3">
+    I USE ARCH BTW
+  </text>
+  <text x="427" y="81" text-anchor="middle" fill="#FFFFFF" opacity="0.82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">
+    ❄️ WINTER EDITION
+  </text>
+</svg>
