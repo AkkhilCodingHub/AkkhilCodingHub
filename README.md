@@ -35,15 +35,15 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 ### 🛠️ Skills & Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,python,html,css,git,github,vscode,linux" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=astro,nextjs,react,ts,tailwind,nodejs,rust,python,html,css,git,github,vscode,linux" alt="Tech Stack Icons" />
 </p>
 
 **🌐 Websites & Full-Stack**
 <p>
+  <img src="https://img.shields.io/badge/Astro-0B2447?style=for-the-badge&logo=astro&logoColor=00D2FF" alt="Astro" />
   <img src="https://img.shields.io/badge/Next.js-0B2447?style=for-the-badge&logo=nextdotjs&logoColor=00D2FF" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-0B2447?style=for-the-badge&logo=react&logoColor=00D2FF" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-0B2447?style=for-the-badge&logo=typescript&logoColor=00D2FF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0B2447?style=for-the-badge&logo=javascript&logoColor=00D2FF" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-0B2447?style=for-the-badge&logo=tailwindcss&logoColor=00D2FF" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Node.js-0B2447?style=for-the-badge&logo=nodedotjs&logoColor=00D2FF" alt="Node.js" />
 </p>
@@ -70,6 +70,7 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
   <img src="https://img.shields.io/badge/Vibe_Coding-0B2447?style=for-the-badge&logo=visualstudiocode&logoColor=00D2FF" alt="Vibe Coding" />
   <img src="https://img.shields.io/badge/Prompt_Engineering-0B2447?style=for-the-badge&logo=anthropic&logoColor=00D2FF" alt="Prompt Engineering" />
   <img src="https://img.shields.io/badge/Python-0B2447?style=for-the-badge&logo=python&logoColor=00D2FF" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-0B2447?style=for-the-badge&logo=rust&logoColor=00D2FF" alt="Rust" />
   <img src="https://img.shields.io/badge/GitHub_Actions-0B2447?style=for-the-badge&logo=githubactions&logoColor=00D2FF" alt="GitHub Actions" />
 </p>
 
