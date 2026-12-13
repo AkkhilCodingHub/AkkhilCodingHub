@@ -37,8 +37,8 @@ def winter_decor() -> str:
         (785, 2.5, 0.70, "5.0s", "-1.9s"),
     ]
     snow_svg = "".join(
-        f"""<circle cx="{x}" cy="-6" r="{r}" fill="#FFFFFF" opacity="{op}">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="{dur}" begin="{beg}" repeatCount="indefinite"/>
+        f"""<circle cx="{x}" cy="0" r="{r}" fill="#FFFFFF" opacity="{op}">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="{dur}" begin="{beg}" repeatCount="indefinite"/>
     </circle>"""
         for x, r, op, dur, beg in flakes
     )

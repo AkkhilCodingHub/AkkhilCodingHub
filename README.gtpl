@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AkkhilCodingHub/AkkhilCodingHub/main/arch-banner.svg" alt="I USE ARCH BTW" />
+  <img src="./arch-banner.svg" alt="I USE ARCH BTW" />
 </p>
 
 <p align="center">

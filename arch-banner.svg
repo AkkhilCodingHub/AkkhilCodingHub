@@ -6,26 +6,26 @@
     </linearGradient>
   </defs>
   <rect width="854" height="96" rx="14" fill="url(#bg)"/>
-  <circle cx="65" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.85">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.2s" begin="0s" repeatCount="indefinite"/>
-    </circle><circle cx="135" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.5s" begin="-1.2s" repeatCount="indefinite"/>
-    </circle><circle cx="205" cy="-6" r="3.0" fill="#FFFFFF" opacity="0.75">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.8s" begin="-2.5s" repeatCount="indefinite"/>
-    </circle><circle cx="285" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="6.0s" begin="-0.8s" repeatCount="indefinite"/>
-    </circle><circle cx="365" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.75">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.5s" begin="-3.1s" repeatCount="indefinite"/>
-    </circle><circle cx="450" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.6">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.2s" begin="-1.7s" repeatCount="indefinite"/>
-    </circle><circle cx="560" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.75">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.6s" begin="-2.2s" repeatCount="indefinite"/>
-    </circle><circle cx="635" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.8s" begin="-0.5s" repeatCount="indefinite"/>
-    </circle><circle cx="710" cy="-6" r="3.0" fill="#FFFFFF" opacity="0.85">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.3s" begin="-3.4s" repeatCount="indefinite"/>
-    </circle><circle cx="785" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.7">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.0s" begin="-1.9s" repeatCount="indefinite"/>
+  <circle cx="65" cy="0" r="2.5" fill="#FFFFFF" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    </circle><circle cx="135" cy="0" r="2.0" fill="#FFFFFF" opacity="0.65">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="5.5s" begin="-1.2s" repeatCount="indefinite"/>
+    </circle><circle cx="205" cy="0" r="3.0" fill="#FFFFFF" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="4.8s" begin="-2.5s" repeatCount="indefinite"/>
+    </circle><circle cx="285" cy="0" r="2.0" fill="#FFFFFF" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="6.0s" begin="-0.8s" repeatCount="indefinite"/>
+    </circle><circle cx="365" cy="0" r="2.5" fill="#FFFFFF" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="4.5s" begin="-3.1s" repeatCount="indefinite"/>
+    </circle><circle cx="450" cy="0" r="2.0" fill="#FFFFFF" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="5.2s" begin="-1.7s" repeatCount="indefinite"/>
+    </circle><circle cx="560" cy="0" r="2.5" fill="#FFFFFF" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="4.6s" begin="-2.2s" repeatCount="indefinite"/>
+    </circle><circle cx="635" cy="0" r="2.0" fill="#FFFFFF" opacity="0.65">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="5.8s" begin="-0.5s" repeatCount="indefinite"/>
+    </circle><circle cx="710" cy="0" r="3.0" fill="#FFFFFF" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="4.3s" begin="-3.4s" repeatCount="indefinite"/>
+    </circle><circle cx="785" cy="0" r="2.5" fill="#FFFFFF" opacity="0.7">
+      <animateTransform attributeName="transform" type="translate" values="0 -8; 14 106" dur="5.0s" begin="-1.9s" repeatCount="indefinite"/>
     </circle>
     <g transform="translate(476, 6)">
       <g>
