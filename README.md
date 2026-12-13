@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/AkkhilCodingHub/AkkhilCodingHub/main/arch-banner.svg" alt="I USE ARCH BTW" />
+</p>
+
+<p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Akkhil Coding Hub Banner" />
 </p>
 
@@ -118,10 +122,6 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 - **YouTube:** <https://www.youtube.com/@AkkhilHub>
 - **X (Twitter):** <https://x.com/AkkhilCodingHub>
 - **LinkedIn:** <https://www.linkedin.com/in/akkhil-sharma>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&fontSize=50&height=90&text=I%20USE%20ARCH%20BTW" alt="I USE ARCH BTW" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2447,100:00D2FF&height=100&section=footer" alt="Footer Wave" />
