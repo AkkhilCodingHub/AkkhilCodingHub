@@ -113,5 +113,9 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 - **LinkedIn:** <https://www.linkedin.com/in/akkhil-sharma>
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&fontSize=50&height=90&text=I%20USE%20ARCH%20BTW" alt="I USE ARCH BTW" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2447,100:00D2FF&height=100&section=footer" alt="Footer Wave" />
 </p>
