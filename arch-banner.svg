@@ -6,22 +6,41 @@
     </linearGradient>
   </defs>
   <rect width="854" height="96" rx="14" fill="url(#bg)"/>
-  <circle cx="70" cy="22" r="2.5" fill="#FFFFFF" opacity="0.8"/><circle cx="130" cy="75" r="2" fill="#FFFFFF" opacity="0.6"/><circle cx="195" cy="18" r="3" fill="#FFFFFF" opacity="0.7"/><circle cx="270" cy="82" r="2" fill="#FFFFFF" opacity="0.5"/><circle cx="340" cy="15" r="2.5" fill="#FFFFFF" opacity="0.7"/><circle cx="520" cy="16" r="2.5" fill="#FFFFFF" opacity="0.7"/><circle cx="610" cy="80" r="2" fill="#FFFFFF" opacity="0.6"/><circle cx="690" cy="22" r="3" fill="#FFFFFF" opacity="0.8"/><circle cx="760" cy="72" r="2.5" fill="#FFFFFF" opacity="0.7"/><circle cx="815" cy="30" r="2" fill="#FFFFFF" opacity="0.6"/><circle cx="45" cy="65" r="2" fill="#FFFFFF" opacity="0.5"/><circle cx="440" cy="85" r="2" fill="#FFFFFF" opacity="0.5"/>
-    <g transform="translate(152, 8) rotate(-14)">
-      <!-- Red hat body -->
-      <path d="M 10 34 C 14 10, 34 2, 48 14 C 54 19, 56 26, 52 34 Z" fill="#D90429"/>
-      <!-- Shadow fold -->
-      <path d="M 32 7 C 40 8, 48 16, 50 32 L 42 32 C 41 20, 36 12, 32 7 Z" fill="#A4061F" opacity="0.6"/>
-      <!-- White pom-pom -->
-      <circle cx="51" cy="14" r="6.5" fill="#FFFFFF"/>
-      <!-- Fluffy white trim -->
-      <rect x="6" y="31" width="48" height="10" rx="5" fill="#FFFFFF"/>
+  <circle cx="65" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    </circle><circle cx="135" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.65">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.5s" begin="-1.2s" repeatCount="indefinite"/>
+    </circle><circle cx="205" cy="-6" r="3.0" fill="#FFFFFF" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.8s" begin="-2.5s" repeatCount="indefinite"/>
+    </circle><circle cx="285" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="6.0s" begin="-0.8s" repeatCount="indefinite"/>
+    </circle><circle cx="365" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.5s" begin="-3.1s" repeatCount="indefinite"/>
+    </circle><circle cx="450" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.2s" begin="-1.7s" repeatCount="indefinite"/>
+    </circle><circle cx="560" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.6s" begin="-2.2s" repeatCount="indefinite"/>
+    </circle><circle cx="635" cy="-6" r="2.0" fill="#FFFFFF" opacity="0.65">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.8s" begin="-0.5s" repeatCount="indefinite"/>
+    </circle><circle cx="710" cy="-6" r="3.0" fill="#FFFFFF" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="4.3s" begin="-3.4s" repeatCount="indefinite"/>
+    </circle><circle cx="785" cy="-6" r="2.5" fill="#FFFFFF" opacity="0.7">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="14 112" dur="5.0s" begin="-1.9s" repeatCount="indefinite"/>
+    </circle>
+    <g transform="translate(476, 6)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-10 20 26; -4 20 26; -10 20 26" dur="2.8s" repeatCount="indefinite"/>
+        <path d="M 6 24 C 10 4, 28 -2, 40 8 C 45 12, 46 18, 42 24 Z" fill="#D90429"/>
+        <path d="M 25 3 C 32 4, 38 11, 40 23 L 33 23 C 32 14, 28 7, 25 3 Z" fill="#A4061F" opacity="0.65"/>
+        <circle cx="42" cy="9" r="5" fill="#FFFFFF"/>
+        <rect x="2" y="21" width="40" height="8" rx="4" fill="#FFFFFF"/>
+      </g>
     </g>
     
-  <text x="427" y="57" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="3">
+  <text x="427" y="62" text-anchor="middle" fill="#FFFFFF" font-family="'Fira Code','DejaVu Sans Mono','Liberation Mono',monospace" font-size="42" font-weight="900" letter-spacing="3">
     I USE ARCH BTW
   </text>
-  <text x="427" y="81" text-anchor="middle" fill="#FFFFFF" opacity="0.82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">
+  <text x="427" y="84" text-anchor="middle" fill="#FFFFFF" opacity="0.85" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">
     ❄️ WINTER EDITION
   </text>
 </svg>
