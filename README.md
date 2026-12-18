@@ -95,7 +95,6 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 
 ### 👷 Currently Working On
 
-- [AkkhilCodingHub/ask-insurance](https://github.com/AkkhilCodingHub/ask-insurance) - 
 - [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN) - 
 - [AkkhilCodingHub/update_script](https://github.com/AkkhilCodingHub/update_script) - Windows Update Scripts &#43; Linux Update Script
 - [AkkhilCodingHub/GuideProBuilds](https://github.com/AkkhilCodingHub/GuideProBuilds) - 
@@ -104,14 +103,12 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 ### 🌱 Latest Projects
 
 - [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN) - 
-- [AkkhilCodingHub/ask-insurance](https://github.com/AkkhilCodingHub/ask-insurance) - 
 - [AkkhilCodingHub/GuideProBuilds](https://github.com/AkkhilCodingHub/GuideProBuilds) - 
 - [AkkhilCodingHub/update_script](https://github.com/AkkhilCodingHub/update_script) - Windows Update Scripts &#43; Linux Update Script
 - [AkkhilCodingHub/resume](https://github.com/AkkhilCodingHub/resume) - my resume
 
 ### 🔨 Recent Pull Requests
 
-- [chore(deps): catch up all Dependabot upgrades and update Next.js, ESLint, and security packages](https://github.com/AkkhilCodingHub/ask-insurance/pull/78) on [AkkhilCodingHub/ask-insurance](https://github.com/AkkhilCodingHub/ask-insurance)
 - [feat(frontend, ci): Add Dark Glassmorphic React Frontend &amp; Manual Pre-Release Action Workflow](https://github.com/AkkhilCodingHub/Project-MN/pull/8) on [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN)
 - [feat: enable dual endpoints, self-healing parser, and GitHub templates](https://github.com/AkkhilCodingHub/Project-MN/pull/2) on [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN)
 
