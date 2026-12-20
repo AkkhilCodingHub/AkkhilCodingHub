@@ -95,6 +95,7 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 
 ### 👷 Currently Working On
 
+- [AkkhilCodingHub/Glint](https://github.com/AkkhilCodingHub/Glint) - 
 - [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN) - 
 - [AkkhilCodingHub/update_script](https://github.com/AkkhilCodingHub/update_script) - Windows Update Scripts &#43; Linux Update Script
 - [AkkhilCodingHub/GuideProBuilds](https://github.com/AkkhilCodingHub/GuideProBuilds) - 
@@ -103,6 +104,7 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 ### 🌱 Latest Projects
 
 - [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN) - 
+- [AkkhilCodingHub/Glint](https://github.com/AkkhilCodingHub/Glint) - 
 - [AkkhilCodingHub/GuideProBuilds](https://github.com/AkkhilCodingHub/GuideProBuilds) - 
 - [AkkhilCodingHub/update_script](https://github.com/AkkhilCodingHub/update_script) - Windows Update Scripts &#43; Linux Update Script
 - [AkkhilCodingHub/resume](https://github.com/AkkhilCodingHub/resume) - my resume
