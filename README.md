@@ -112,7 +112,6 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 ### 🔨 Recent Pull Requests
 
 - [feat(frontend, ci): Add Dark Glassmorphic React Frontend &amp; Manual Pre-Release Action Workflow](https://github.com/AkkhilCodingHub/Project-MN/pull/8) on [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN)
-- [feat: enable dual endpoints, self-healing parser, and GitHub templates](https://github.com/AkkhilCodingHub/Project-MN/pull/2) on [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN)
 
 ---
 
