@@ -111,7 +111,7 @@ I build **modern websites**, **cross-platform React Native apps**, and **AI-powe
 
 ### 🔨 Recent Pull Requests
 
-- [feat(frontend, ci): Add Dark Glassmorphic React Frontend &amp; Manual Pre-Release Action Workflow](https://github.com/AkkhilCodingHub/Project-MN/pull/8) on [AkkhilCodingHub/Project-MN](https://github.com/AkkhilCodingHub/Project-MN)
+- [feat: Interactive 3D PC Builder, Visual Modes &amp; Benchmark Engine](https://github.com/AkkhilCodingHub/GuideProBuilds/pull/4) on [AkkhilCodingHub/GuideProBuilds](https://github.com/AkkhilCodingHub/GuideProBuilds)
 
 ---
 
